@@ -1,4 +1,5 @@
 {
   "name": "LoginSystem",
-  "displayName": "LoginSystem"
+  "displayName": "LoginSystem",
+  "package": "com.loginsystem"
 }
